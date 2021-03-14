@@ -2,7 +2,8 @@ The visual appearance of the privacy notice can be easily customized using the s
 
 Here are all variables you can customize out of the box. All are set for the `.coofiefox` class selector.
 
-```.cookiefox{
+```
+.cookiefox{
 	--cookiefox--color-primary: #000000;
 	--cookiefox--color-secondary: #666666;
 	--cookiefox--color-accent: #60B665;
@@ -25,5 +26,6 @@ Here are all variables you can customize out of the box. All are set for the `.c
 	--cookiefox__footer--color-border: rgba(0,0,0,0.05);
 	--cookiefox__embed--background: #f0f0f0;
 	--cookiefox__embed--border-color: #e8e8e8;
-}```
+}
+```
 
