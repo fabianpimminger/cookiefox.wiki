@@ -1,6 +1,6 @@
 The visual appearance of the privacy notice can be easily customized using the settings page in WordPress. For advanced customization, you can either include your own stylesheet in a (child) theme or use CSS Variables ([custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)). This makes Customization without overriding styles in the CSS cascade or - even worse - using `!important`.
 
-Here are all variables you can customize out of the box. All are set for the `.coofiefox` class selector.
+Here are all variables you can customize out of the box and the default values used by CookieFox. All are set for the `.coofiefox` class selector.
 
 ```
 .cookiefox{
@@ -29,3 +29,26 @@ Here are all variables you can customize out of the box. All are set for the `.c
 }
 ```
 
+## Use the WordPress Customizer to change the Appearance of CookieFox
+
+In the Dashboard, go to "Appearance" → "Customize" and click "Additional CSS" in the sidebar to access the CSS editor. You can copy and paste the code above to get started and adapt the variables you need to achieve your desired appearance. It's as easy as that:
+
+
+
+## Examples
+
+### Set the font-family to a custom font
+
+```
+.cookiefox{
+    --cookiefox--font-family: "Open Sans";
+}
+```
+
+### Disable the rounded border and box shadow of the modal notice
+```
+.cookiefox{
+    --cookiefox__notice--box-shadow: none;
+    --cookiefox__modal--border-radius: 0px;
+}
+```
