@@ -31,9 +31,9 @@ Here are all variables you can customize out of the box and the default values u
 
 ## Use the WordPress Customizer to change the Appearance of CookieFox
 
-In the Dashboard, go to "Appearance" → "Customize" and click "Additional CSS" in the sidebar to access the CSS editor. You can copy and paste the code above to get started and adapt the variables you need to achieve your desired appearance. It's as easy as that:
+In the Dashboard, go to "Appearance" → "Customize" and click "Additional CSS" in the sidebar to access the CSS editor. You can copy and paste the code above to get started and adapt the variables you need to achieve your desired appearance. Then, click "Publish":
 
-
+[[/images/css-variables-customizer.png|width=500px|alt=WordPress Customizer]]
 
 ## Examples
 
