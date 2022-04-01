@@ -3,5 +3,6 @@ Welcome to the CookieFox! A performant and accessible cookie notice and consent 
 ## Documentation
 * [[CSS-Variables]] (custom properties)
 * [[Shortcodes]]
+* [[Javascript API]]
 ## How To Use
 * [Customize the Appearance of CookieFox using CSS Variables](CSS-Variables)
