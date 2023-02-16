@@ -34,6 +34,8 @@ Returns the user consent as an object of categories (category consent mode) or a
 
 ## Init
 
+Is triggered after Cookiefox is initialised
+
 `cookiefox:init`
 
 ### Example Usage
@@ -44,6 +46,8 @@ Returns the user consent as an object of categories (category consent mode) or a
 <br />
 
 ## Consent Changed
+
+Is triggered after Cookiefox consent has been changed. This happens everytime the cookie notice is closed and once after the initial page load. This event should be used to watch consent changes. The consent (see `getConsent()` api) is returned in the detail property of the event object.
 
 `cookiefox:consent-changed`
 
