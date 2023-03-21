@@ -30,6 +30,24 @@ Returns the user consent as an object of categories (category consent mode) or a
 
 <br />
 
+## Set Consent
+
+Sets the consent (true, false) in CookieFox. A category parameter must be present if the category consent mode is used - omit in single consent mode.
+
+`cookiefox.api.setConsent(consent)`
+
+`cookiefox.api.setConsent(consent, category)`
+
+### Example Usage
+
+`cookiefox.api.setConsent(true)`
+
+`cookiefox.api.setConsent(true, 'marketing')`
+
+`cookiefox.api.setConsent(false, 'statistics')`
+
+<br>
+
 # Events
 
 ## Init
