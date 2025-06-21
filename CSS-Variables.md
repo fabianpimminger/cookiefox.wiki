@@ -15,6 +15,7 @@ Here are all variables you can customize out of the box and the default values u
 	--cookiefox--line-height: 1.5;
 	--cookiefox__notice--box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
 	--cookiefox__modal--border-radius: 6px;
+	--cookiefox__title--font-family: inherit;
 	--cookiefox__title--font-size: 1.3125em;
 	--cookiefox__title--font-weight: bold;
 	--cookiefox__text--font-size: 0.875em;
